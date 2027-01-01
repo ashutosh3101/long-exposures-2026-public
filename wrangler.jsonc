@@ -1,0 +1,13 @@
+{
+  "name": "long-exposures-2026",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  // no public links to older or unreleased versions of the site
+  "preview_urls": false,
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    // every request goes through worker.js, so images are covered too
+    "run_worker_first": true
+  }
+}

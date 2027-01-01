@@ -1,0 +1,6 @@
+# Publish only the site itself. Anything new stays private unless listed here.
+/*
+!/index.html
+!/robots.txt
+!/img
+!/dl
